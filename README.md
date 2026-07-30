@@ -19,7 +19,7 @@ Developed as part of an AI Hackathon.
 
 ## Live Demo
 
-[Try EndoSense](https://ka.nz/ai/joudalamoudi)
+[Try EndoSense](https://try.ka.nz/ai/joudalamoudi)
 
 ## Disclaimer
 

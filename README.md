@@ -17,6 +17,10 @@ EndoSense analyzes user-reported symptoms and provides health information, perso
 
 Developed as part of an AI Hackathon.
 
+## Live Demo
+
+[Try EndoSense](https://ka.nz/ai/joudalamoudi)
+
 ## Disclaimer
 
 EndoSense is an educational support tool and does not provide medical diagnosis.
